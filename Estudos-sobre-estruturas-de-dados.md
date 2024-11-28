@@ -1,0 +1,1 @@
+Durante o terceiro semestre estudamos algoritmos novos para gerenciamento de dados, esse repositório contém o trabalho de desenvolver uma árvore binária e explicar como ela funciona. Trabalhando com nodos. 
